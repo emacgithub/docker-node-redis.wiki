@@ -20,4 +20,6 @@
     * reloading the page should increase the vistor count
 11. List the docker compose services running
     * `docker-compose ps` 
+12. Stop all docker compose services
+    * `docker-compose down`
    
