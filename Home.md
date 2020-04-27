@@ -22,4 +22,6 @@
     * `docker-compose ps` 
 12. Stop all docker compose services
     * `docker-compose down`
+13. Check that all the services have stopped
+    * `docker-compose ps`
    
