@@ -8,4 +8,6 @@
 4. Create [dockerFile](https://github.com/emacgithub/docker-node-redis/blob/master/Dockerfile) to create a express node image
 5. Build docker image
    * `docker build . -t nuttyoctopus/docker-node-redis`
+6. Get redis image from dockerhub
+   * `docker run redis`
    
