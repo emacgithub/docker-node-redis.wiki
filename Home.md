@@ -13,4 +13,6 @@
 7. Create [docker-compose.yml](https://github.com/emacgithub/docker-node-redis/blob/master/docker-compose.yml) to start up a node container and a redis container and allow them to communicate to each other
 8. Create an instance of all the containers defined in the docker-compose.yml (node and redis)
    * `docker-compose up` (looks for the docker-compose.yml file in current directory to run against)
+9. Making any changes to the docker-compose.yml file you will need to add `--build` flag to pick up changes
+   * `docker -compose up --build`
    
