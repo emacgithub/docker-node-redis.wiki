@@ -18,4 +18,6 @@
 10. Test the app
     * `localhost:4001`
     * reloading the page should increase the vistor count
+11. List the docker compose services running
+    * `docker-compose ps` 
    
