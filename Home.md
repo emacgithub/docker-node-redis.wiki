@@ -10,4 +10,5 @@
    * `docker build . -t nuttyoctopus/docker-node-redis`
 6. Get redis image from dockerhub
    * `docker run redis`
+7. Create [docker-compose.yml](https://github.com/emacgithub/docker-node-redis/blob/master/docker-compose.yml) to start up a node container and a redis container and allow them to communicate to each other
    
