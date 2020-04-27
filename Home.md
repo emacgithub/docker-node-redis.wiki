@@ -6,4 +6,6 @@
    * It has a start script that will execute `node index.js` which will start the node server using index.js
 3. Create [index.js](https://github.com/emacgithub/docker-node-redis/blob/master/index.js) file that has all the application code.
 4. Create [dockerFile](https://github.com/emacgithub/docker-node-redis/blob/master/Dockerfile) to create a express node image
+5. Build docker image
+   * `docker build . -t nuttyoctopus/docker-node-redis`
    
