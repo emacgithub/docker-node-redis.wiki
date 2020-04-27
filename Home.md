@@ -3,3 +3,4 @@
 1. Create the node container
    * Create package.json using express node as our node server
 
+   [[images/package-json.png]]
