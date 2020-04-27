@@ -16,6 +16,6 @@
 9. If you need to rebuild images defined in the docker-compose.yml file then you will need to add `--build` flag to pick up changes
    * `docker -compose up --build`
 10. Test the app
-    * `localhost:40001`
+    * `localhost:4001`
     * reloading the page should increase the vistor count
    
