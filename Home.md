@@ -1,4 +1,4 @@
-# Create a node and redis docker container that talk to each other
+## Create a node and redis docker container that talk to each other
 
 1. Create a directory for the project
 2. Create [package.json](https://github.com/emacgithub/docker-node-redis/blob/master/package.json) 
@@ -25,3 +25,5 @@
 13. Check that all the services have stopped
     * `docker-compose ps`
    
+## Restart Policies
+   [[images/restart-policies.png]]
