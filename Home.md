@@ -25,5 +25,14 @@
 13. Check that all the services have stopped
     * `docker-compose ps`
    
-## Restart Policies
+## Test Restart Policies (on-failure)
+   The restart policies options that can be added to the docker-compose.yml file for each container
    [[images/restart-policies.png]]
+
+1.  Add restart polic of on-failure for the node-app
+    * docker-compose.yml has a restart policy of `on-failure` for the `node-app`.  If the node-app stops it will restart
+2. Change the index.js file to end the node-app service.  Uncomment out `process.exit(0)`
+3. Rebuild the services
+   * `docker-compose up --build`
+4. See that the node-app service restarted
+   * `docker-compose ps`
