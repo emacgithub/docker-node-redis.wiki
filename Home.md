@@ -25,16 +25,19 @@
 13. Check that all the services have stopped
     * `docker-compose ps`
    
-## Test Restart Policies (on-failure)
+## Test Restart Policies
    The restart policies options that can be added to the docker-compose.yml file for each container
    [[images/restart-policies.png]]
 
+### on-failure restart policy
+    If process exists gracefully then don't restart.  If doesn't end gracefully then restart.
 1.  Add restart policy of on-failure for the node-app
-    * [docker-compose.yml](https://github.com/emacgithub/docker-node-redis/blob/master/docker-compose.yml) has a restart policy of `on-failure` for the `node-app`.  If the node-app stops it will restart
-2. Change the [index.js](https://github.com/emacgithub/docker-node-redis/blob/master/index.js) file to end the node-app service.  Uncomment out `process.exit(0)`
+    * [docker-compose.yml](https://github.com/emacgithub/docker-node-redis/blob/master/docker-compose.yml) has a restart policy of `on-failure` for the `node-app`.  If the node-app stops ungracefully (ctrl-c) it will restart
+2. Change the [index.js](https://github.com/emacgithub/docker-node-redis/blob/master/index.js) file to end the node-app service ungracefully.  Uncomment out `process.exit(0)` and change it to `process.exit(1)`. `exit(0)` is graceful termination.  `exit(1)` is ungraceful termination
 3. Rebuild the services
    * `docker-compose up --build`
 4. Hit the root url that will end the app
    * `localhost:4001`
-4. See that the node-app service stopped and restarted
-   * `docker-compose ps` (type fast after hitting url to see it stopped)
+5. See that the node-app service restarted
+   * `docker-compose ps`
+6. Change `process.exit(0)` in the index.js file and rebuild services and the node-app will end when you hit the url and not restart
