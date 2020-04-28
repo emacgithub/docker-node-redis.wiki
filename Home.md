@@ -30,8 +30,8 @@
    [[images/restart-policies.png]]
 
 1.  Add restart polic of on-failure for the node-app
-    * docker-compose.yml has a restart policy of `on-failure` for the `node-app`.  If the node-app stops it will restart
-2. Change the index.js file to end the node-app service.  Uncomment out `process.exit(0)`
+    * [docker-compose.yml](https://github.com/emacgithub/docker-node-redis/blob/master/docker-compose.yml) has a restart policy of `on-failure` for the `node-app`.  If the node-app stops it will restart
+2. Change the [index.js](https://github.com/emacgithub/docker-node-redis/blob/master/index.js) file to end the node-app service.  Uncomment out `process.exit(0)`
 3. Rebuild the services
    * `docker-compose up --build`
 4. Hit the root url that will end the app
