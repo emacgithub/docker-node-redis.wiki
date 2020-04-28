@@ -42,5 +42,5 @@
    * `docker-compose ps`
 6. Change `process.exit(0)` in the index.js file and rebuild services and the node-app will end when you hit the url and not restart
 
-## Push the express node docker image created from the [Dockerfile](https://github.com/emacgithub/docker-node-redis/blob/master/Dockerfile) up to docker hub
+## Push the express node docker image created from the [Dockerfile](https://github.com/emacgithub/docker-node-redis/blob/master/Dockerfile) up to [DockerHub](https://hub.docker.com/)
    * `docker image push nuttyoctopus/docker-node-redis`
