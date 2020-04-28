@@ -34,5 +34,7 @@
 2. Change the index.js file to end the node-app service.  Uncomment out `process.exit(0)`
 3. Rebuild the services
    * `docker-compose up --build`
-4. See that the node-app service restarted
-   * `docker-compose ps`
+4. Hit the root url that will end the app
+   * `localhost:4001`
+4. See that the node-app service stopped and restarted
+   * `docker-compose ps` (type fast after hitting url to see it stopped)
